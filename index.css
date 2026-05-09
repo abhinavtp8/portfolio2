@@ -1,0 +1,84 @@
+body{
+    font-family: 'Inter' , sans-serif;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+}
+
+.header{
+    padding: 25px 35px;
+    font-size: 20px;
+}
+
+.hero-content{
+    padding-left: 100px;
+    margin-top: 70px;
+    
+}
+
+.main-text{
+    font-size: 70px;
+}
+
+.main-text1{
+    color: blue;
+}
+
+.sub-text{
+    font-size: larger;
+    margin-top: 40px;
+    color: gray;
+}
+
+.btn1{
+    height: 60px;
+    width: 200px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: black;
+}
+
+.btn-text{
+    color: white;
+    margin-top: 10px;
+}
+
+.project-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    margin: 50px 150px;
+}
+
+
+.contacts{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.socials{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.email-link{
+    font-size: 50px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.contact{
+    margin-top: 300px;
+    margin-bottom: 100px;
+}
+
+.selected-work{
+    margin: 70px 100px;
+}
